@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "dependents_list": {
-    "as_of": "2026-11-27",
+    "as_of": "2026-11-28",
     "repos": [
       {
         "owner": "cypherstack",
         "repo": "stack_wallet",
-        "stars": 474,
+        "stars": 473,
         "forks": 129
       },
       {
@@ -264,6 +264,11 @@
     ]
   },
   "daily": [
+    {
+      "date": "2026-11-28",
+      "dependent_repos": 91,
+      "dependent_packages": 7
+    },
     {
       "date": "2026-11-27",
       "dependent_repos": 91,
