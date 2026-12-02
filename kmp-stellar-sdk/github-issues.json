@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "summary": {
-    "as_of": "2026-11-30",
-    "collected_at": "2026-11-30T23:29:11Z",
+    "as_of": "2026-12-02",
+    "collected_at": "2026-12-02T08:06:22Z",
     "definition_version": 3,
     "coverage": "complete",
     "community_issues_created_365d": 13,
@@ -13,9 +13,9 @@
     "community_pr_median_close_hours": 3.8,
     "maintainer_prs_created_365d": 109,
     "maintainer_prs_closed_365d": 109,
-    "bot_prs_created_365d": 38,
+    "bot_prs_created_365d": 39,
     "response_coverage": "complete",
-    "response_collected_at": "2026-11-30T23:29:11Z",
+    "response_collected_at": "2026-12-02T08:06:22Z",
     "community_issues_response_cohort_90d": 11,
     "community_issues_response_eligible_90d": 11,
     "community_issues_answered_within_48h_90d": 11,
@@ -37,13 +37,57 @@
     "community_prs_still_open_90d": 0
   },
   "open_scan": {
-    "observed_at": "2026-11-30T23:29:11Z",
+    "observed_at": "2026-12-02T08:06:22Z",
     "open_issues": 0,
     "open_prs": 0,
     "issue_median_age_days": null,
     "pr_median_age_days": null
   },
   "history": [
+    {
+      "as_of": "2026-12-02",
+      "collected_at": "2026-12-02T08:06:22Z",
+      "definition_version": 3,
+      "coverage": "complete",
+      "community_issues_created_365d": 13,
+      "community_issues_closed_365d": 13,
+      "community_issue_median_close_hours": 29.3,
+      "community_prs_created_365d": 6,
+      "community_prs_closed_365d": 6,
+      "community_pr_median_close_hours": 3.8,
+      "maintainer_prs_created_365d": 109,
+      "maintainer_prs_closed_365d": 109,
+      "bot_prs_created_365d": 39,
+      "response_coverage": "complete",
+      "response_collected_at": "2026-12-02T08:06:22Z",
+      "community_issues_response_cohort_90d": 11,
+      "community_issues_response_eligible_90d": 11,
+      "community_issues_answered_within_48h_90d": 11,
+      "community_issues_median_first_response_hours": 3.7,
+      "community_issues_unanswered_90d": 0,
+      "community_issues_pending_90d": 0,
+      "community_issues_unknown_attribution_90d": 0,
+      "community_issues_unknown_clock_90d": 0,
+      "community_prs_response_cohort_90d": 2,
+      "community_prs_response_eligible_90d": 2,
+      "community_prs_answered_within_48h_90d": 2,
+      "community_prs_median_first_response_hours": 3.8,
+      "community_prs_unanswered_90d": 0,
+      "community_prs_pending_90d": 0,
+      "community_prs_unknown_attribution_90d": 0,
+      "community_prs_unknown_clock_90d": 0,
+      "community_prs_merged_90d": 2,
+      "community_prs_closed_without_merge_90d": 0,
+      "community_prs_still_open_90d": 0,
+      "date": "2026-12-02",
+      "open_scan": {
+        "observed_at": "2026-12-02T08:06:22Z",
+        "open_issues": 0,
+        "open_prs": 0,
+        "issue_median_age_days": null,
+        "pr_median_age_days": null
+      }
+    },
     {
       "as_of": "2026-11-30",
       "collected_at": "2026-11-30T23:29:11Z",
@@ -3170,6 +3214,26 @@
     }
   ],
   "issues": [
+    {
+      "number": 202,
+      "title": "chore(deps): bump ruby/setup-ruby from 1.344.0 to 1.345.0",
+      "type": "pr",
+      "state": "closed",
+      "author": "dependabot[bot]",
+      "author_association": "CONTRIBUTOR",
+      "created_at": "2026-12-01T11:45:41Z",
+      "closed_at": "2026-12-01T19:54:00Z",
+      "updated_at": "2026-12-01T19:54:03Z",
+      "url": "https://github.com/Soneso/kmp-stellar-sdk/pull/202",
+      "draft": false,
+      "first_response_at": null,
+      "first_response_hours": null,
+      "time_to_close_hours": 8.1,
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ]
+    },
     {
       "number": 201,
       "title": "Add a security policy",
