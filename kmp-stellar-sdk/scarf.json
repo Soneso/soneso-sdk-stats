@@ -1,58 +1,58 @@
 {
   "schema_version": 1,
   "latest": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-02",
     "data_through": "2026-11-27",
-    "downloads_90d": 27863,
-    "unique_sources_90d": 2644,
-    "window_start": "2026-09-02",
-    "window_end": "2026-12-01"
+    "downloads_90d": 27263,
+    "unique_sources_90d": 2617,
+    "window_start": "2026-09-04",
+    "window_end": "2026-12-03"
   },
   "packages_90d": [
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
-      "downloads": 3879,
-      "unique_origins": 376
+      "downloads": 3622,
+      "unique_origins": 369
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
-      "downloads": 3520,
-      "unique_origins": 459
+      "downloads": 3469,
+      "unique_origins": 452
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 3510,
-      "unique_origins": 331
+      "downloads": 3435,
+      "unique_origins": 319
     },
     {
       "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 3449,
-      "unique_origins": 474
+      "downloads": 3380,
+      "unique_origins": 471
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-jvm",
-      "downloads": 3155,
-      "unique_origins": 432
+      "downloads": 3142,
+      "unique_origins": 429
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 3055,
-      "unique_origins": 376
+      "downloads": 3047,
+      "unique_origins": 372
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 3030,
-      "unique_origins": 965
+      "downloads": 2950,
+      "unique_origins": 950
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 2300,
-      "unique_origins": 392
+      "downloads": 2288,
+      "unique_origins": 387
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 1965,
-      "unique_origins": 339
+      "downloads": 1930,
+      "unique_origins": 334
     }
   ],
   "daily": [
