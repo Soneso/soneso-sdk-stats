@@ -1,57 +1,57 @@
 {
   "schema_version": 1,
   "latest": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "data_through": "2026-11-30",
-    "downloads_90d": 32542,
-    "unique_sources_90d": 2700,
-    "window_start": "2026-09-06",
-    "window_end": "2026-12-05"
+    "downloads_90d": 32501,
+    "unique_sources_90d": 2690,
+    "window_start": "2026-09-07",
+    "window_end": "2026-12-06"
   },
   "packages_90d": [
     {
       "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
-      "downloads": 4554,
-      "unique_origins": 457
+      "downloads": 4549,
+      "unique_origins": 455
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
-      "downloads": 4068,
-      "unique_origins": 380
-    },
-    {
-      "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 3852,
-      "unique_origins": 483
+      "downloads": 4065,
+      "unique_origins": 378
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-jvm",
-      "downloads": 3851,
-      "unique_origins": 448
+      "downloads": 3846,
+      "unique_origins": 445
+    },
+    {
+      "name": "com.soneso.stellar/stellar-sdk",
+      "downloads": 3846,
+      "unique_origins": 481
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 3689,
-      "unique_origins": 312
+      "downloads": 3686,
+      "unique_origins": 310
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 3506,
-      "unique_origins": 963
+      "downloads": 3497,
+      "unique_origins": 959
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 3494,
+      "downloads": 3491,
       "unique_origins": 391
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 3434,
-      "unique_origins": 407
+      "downloads": 3428,
+      "unique_origins": 404
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 2094,
+      "downloads": 2093,
       "unique_origins": 342
     }
   ],
