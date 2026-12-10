@@ -1,13 +1,20 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-12-08T21:53:41Z",
+  "collected_at": "2026-12-10T00:47:41Z",
   "latest": {
-    "total": 70584,
-    "monthly": 2790,
-    "daily": 93,
+    "total": 70686,
+    "monthly": 2599,
+    "daily": 99,
     "favers": 42
   },
   "daily": [
+    {
+      "date": "2026-12-10",
+      "total": 70686,
+      "monthly": 2599,
+      "daily": 99,
+      "favers": 42
+    },
     {
       "date": "2026-12-08",
       "total": 70584,
@@ -1984,7 +1991,7 @@
     }
   ],
   "monthly_history": {
-    "collected_at": "2026-12-08T21:53:41Z",
+    "collected_at": "2026-12-10T00:47:41Z",
     "source": "packagist stats/all.json average=daily, summed per calendar month",
     "months": [
       {
@@ -2349,9 +2356,9 @@
       },
       {
         "month": "2026-12",
-        "downloads": 428,
+        "downloads": 606,
         "first_day": "2026-12-01",
-        "last_day": "2026-12-06"
+        "last_day": "2026-12-08"
       }
     ]
   }
