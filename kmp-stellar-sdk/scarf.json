@@ -1,72 +1,76 @@
 {
   "schema_version": 1,
   "latest": {
-    "as_of": "2026-12-10",
-    "data_through": "2026-12-07",
-    "downloads_90d": 32260,
-    "unique_sources_90d": 2641,
-    "window_start": "2026-09-12",
-    "window_end": "2026-12-11"
+    "as_of": "2026-12-11",
+    "data_through": "2026-12-08",
+    "downloads_90d": 32442,
+    "unique_sources_90d": 2525,
+    "window_start": "2026-09-13",
+    "window_end": "2026-12-12"
   },
   "packages_90d": [
     {
       "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
-      "downloads": 4561,
-      "unique_origins": 444
+      "downloads": 4511,
+      "unique_origins": 405
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
-      "downloads": 4042,
-      "unique_origins": 365
-    },
-    {
-      "name": "com.soneso.stellar/stellar-sdk-jvm",
-      "downloads": 3836,
-      "unique_origins": 425
+      "downloads": 4089,
+      "unique_origins": 364
     },
     {
       "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 3806,
-      "unique_origins": 454
+      "downloads": 3902,
+      "unique_origins": 472
+    },
+    {
+      "name": "com.soneso.stellar/stellar-sdk-jvm",
+      "downloads": 3839,
+      "unique_origins": 374
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 3680,
-      "unique_origins": 306
+      "downloads": 3703,
+      "unique_origins": 284
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 3468,
-      "unique_origins": 410
+      "downloads": 3519,
+      "unique_origins": 418
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 3424,
-      "unique_origins": 921
+      "downloads": 3461,
+      "unique_origins": 917
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 3369,
-      "unique_origins": 386
+      "downloads": 3354,
+      "unique_origins": 359
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 2074,
-      "unique_origins": 335
+      "downloads": 2064,
+      "unique_origins": 315
     }
   ],
   "daily": [
     {
+      "date": "2026-12-08",
+      "downloads": 35
+    },
+    {
       "date": "2026-12-07",
-      "downloads": 52
+      "downloads": 415
     },
     {
       "date": "2026-12-06",
-      "downloads": 20
+      "downloads": 75
     },
     {
       "date": "2026-12-05",
-      "downloads": 107
+      "downloads": 138
     },
     {
       "date": "2026-12-04",
