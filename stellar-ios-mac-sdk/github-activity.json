@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
   "releases": {
-    "collected_at": "2026-12-10T00:56:41Z",
+    "collected_at": "2026-12-11T03:36:04Z",
     "summary": {
-      "total_releases": 156,
-      "latest_release": "3.17.0",
-      "latest_release_date": "2026-11-26",
-      "releases_last_90d": 7,
-      "releases_last_365d": 22,
-      "avg_days_between_releases": 20.6
+      "total_releases": 157,
+      "latest_release": "3.18.0",
+      "latest_release_date": "2026-12-10",
+      "releases_last_90d": 8,
+      "releases_last_365d": 23,
+      "avg_days_between_releases": 20.5
     },
     "all": [
+      {
+        "tag": "3.18.0",
+        "name": "v3.18.0 - Horizon response hardening",
+        "published_at": "2026-12-10T17:23:26Z",
+        "prerelease": false
+      },
       {
         "tag": "3.17.0",
         "name": "v3.17.0 - Stellar Asset Contract client and exact XDR round trips",
@@ -950,29 +956,29 @@
     ]
   },
   "commits": {
-    "collected_at": "2026-12-10T00:56:41Z",
+    "collected_at": "2026-12-11T03:36:04Z",
     "weekly": [
       {
         "week_start": "2026-12-06",
-        "total": 0,
+        "total": 2,
         "days": [
           0,
           0,
           0,
           0,
-          0,
+          2,
           0,
           0
         ]
       },
       {
         "week_start": "2026-11-29",
-        "total": 2,
+        "total": 3,
         "days": [
           0,
           0,
           2,
-          0,
+          1,
           0,
           0,
           0
