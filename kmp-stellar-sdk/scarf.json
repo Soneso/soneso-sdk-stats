@@ -1,64 +1,68 @@
 {
   "schema_version": 1,
   "latest": {
-    "as_of": "2026-12-12",
-    "data_through": "2026-12-09",
-    "downloads_90d": 32466,
-    "unique_sources_90d": 2543,
-    "window_start": "2026-09-14",
-    "window_end": "2026-12-13"
+    "as_of": "2026-12-13",
+    "data_through": "2026-12-10",
+    "downloads_90d": 32601,
+    "unique_sources_90d": 2532,
+    "window_start": "2026-09-15",
+    "window_end": "2026-12-14"
   },
   "packages_90d": [
     {
       "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
       "downloads": 4513,
-      "unique_origins": 415
+      "unique_origins": 412
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
-      "downloads": 4083,
-      "unique_origins": 369
+      "downloads": 4082,
+      "unique_origins": 367
     },
     {
       "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 3903,
-      "unique_origins": 470
+      "downloads": 3952,
+      "unique_origins": 485
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-jvm",
-      "downloads": 3823,
-      "unique_origins": 368
+      "downloads": 3849,
+      "unique_origins": 370
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 3693,
-      "unique_origins": 276
+      "downloads": 3689,
+      "unique_origins": 272
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 3526,
-      "unique_origins": 421
+      "downloads": 3539,
+      "unique_origins": 423
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 3447,
-      "unique_origins": 911
+      "downloads": 3445,
+      "unique_origins": 909
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 3344,
-      "unique_origins": 360
+      "downloads": 3334,
+      "unique_origins": 356
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 2134,
-      "unique_origins": 323
+      "downloads": 2198,
+      "unique_origins": 332
     }
   ],
   "daily": [
     {
+      "date": "2026-12-10",
+      "downloads": 168
+    },
+    {
       "date": "2026-12-09",
-      "downloads": 76
+      "downloads": 97
     },
     {
       "date": "2026-12-08",
