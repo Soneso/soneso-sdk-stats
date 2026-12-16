@@ -2,7 +2,7 @@
   "schema_version": 3,
   "summary": {
     "as_of": "2026-12-16",
-    "collected_at": "2026-12-16T04:48:18Z",
+    "collected_at": "2026-12-16T19:58:37Z",
     "definition_version": 3,
     "coverage": "complete",
     "community_issues_created_365d": 17,
@@ -15,7 +15,7 @@
     "maintainer_prs_closed_365d": 114,
     "bot_prs_created_365d": 31,
     "response_coverage": "complete",
-    "response_collected_at": "2026-12-16T04:48:18Z",
+    "response_collected_at": "2026-12-16T19:58:37Z",
     "community_issues_response_cohort_90d": 13,
     "community_issues_response_eligible_90d": 13,
     "community_issues_answered_within_48h_90d": 13,
@@ -37,7 +37,7 @@
     "community_prs_still_open_90d": 0
   },
   "open_scan": {
-    "observed_at": "2026-12-16T04:48:18Z",
+    "observed_at": "2026-12-16T19:58:37Z",
     "open_issues": 0,
     "open_prs": 0,
     "issue_median_age_days": null,
@@ -46,7 +46,7 @@
   "history": [
     {
       "as_of": "2026-12-16",
-      "collected_at": "2026-12-16T04:48:18Z",
+      "collected_at": "2026-12-16T19:58:37Z",
       "definition_version": 3,
       "coverage": "complete",
       "community_issues_created_365d": 17,
@@ -59,7 +59,7 @@
       "maintainer_prs_closed_365d": 114,
       "bot_prs_created_365d": 31,
       "response_coverage": "complete",
-      "response_collected_at": "2026-12-16T04:48:18Z",
+      "response_collected_at": "2026-12-16T19:58:37Z",
       "community_issues_response_cohort_90d": 13,
       "community_issues_response_eligible_90d": 13,
       "community_issues_answered_within_48h_90d": 13,
@@ -81,7 +81,7 @@
       "community_prs_still_open_90d": 0,
       "date": "2026-12-16",
       "open_scan": {
-        "observed_at": "2026-12-16T04:48:18Z",
+        "observed_at": "2026-12-16T19:58:37Z",
         "open_issues": 0,
         "open_prs": 0,
         "issue_median_age_days": null,
