@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repo": {
-    "collected_at": "2026-12-16T04:46:18Z",
+    "collected_at": "2026-12-16T19:56:30Z",
     "daily": [
       {
         "date": "2026-12-16",
@@ -2302,14 +2302,24 @@
     ]
   },
   "views": {
-    "collected_at": "2026-12-16T04:46:18Z",
+    "collected_at": "2026-12-16T19:56:30Z",
     "summary": {
       "last_14_days": {
-        "count": 87,
-        "uniques": 93
+        "count": 106,
+        "uniques": 99
       }
     },
     "daily": [
+      {
+        "date": "2026-12-15",
+        "count": 12,
+        "uniques": 12
+      },
+      {
+        "date": "2026-12-14",
+        "count": 7,
+        "uniques": 7
+      },
       {
         "date": "2026-12-13",
         "count": 5,
