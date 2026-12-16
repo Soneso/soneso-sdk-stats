@@ -2,17 +2,17 @@
   "schema_version": 1,
   "latest": {
     "as_of": "2026-12-16",
-    "data_through": "2026-12-13",
-    "downloads_90d": 29679,
-    "unique_sources_90d": 2417,
+    "data_through": "2026-12-14",
+    "downloads_90d": 30464,
+    "unique_sources_90d": 2429,
     "window_start": "2026-09-18",
     "window_end": "2026-12-17"
   },
   "packages_90d": [
     {
       "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 3983,
-      "unique_origins": 488
+      "downloads": 3993,
+      "unique_origins": 490
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-jvm",
@@ -21,8 +21,8 @@
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
-      "downloads": 3769,
-      "unique_origins": 389
+      "downloads": 3778,
+      "unique_origins": 392
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
@@ -31,34 +31,38 @@
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 3350,
-      "unique_origins": 336
-    },
-    {
-      "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 3155,
-      "unique_origins": 869
-    },
-    {
-      "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 2945,
-      "unique_origins": 262
+      "downloads": 3357,
+      "unique_origins": 338
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 2839,
-      "unique_origins": 397
+      "downloads": 3304,
+      "unique_origins": 404
+    },
+    {
+      "name": "com.soneso.stellar/stellar-sdk-macosarm64",
+      "downloads": 3220,
+      "unique_origins": 264
+    },
+    {
+      "name": "com.soneso.stellar/stellar-sdk-js",
+      "downloads": 3162,
+      "unique_origins": 870
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 2150,
-      "unique_origins": 325
+      "downloads": 2162,
+      "unique_origins": 327
     }
   ],
   "daily": [
     {
+      "date": "2026-12-14",
+      "downloads": 45
+    },
+    {
       "date": "2026-12-13",
-      "downloads": 1075
+      "downloads": 1815
     },
     {
       "date": "2026-12-12",
