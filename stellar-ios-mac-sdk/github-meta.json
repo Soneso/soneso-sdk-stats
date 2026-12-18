@@ -1,8 +1,16 @@
 {
   "schema_version": 1,
   "repo": {
-    "collected_at": "2026-12-17T16:39:38Z",
+    "collected_at": "2026-12-18T16:20:12Z",
     "daily": [
+      {
+        "date": "2026-12-18",
+        "stars": 129,
+        "forks": 56,
+        "open_issues_and_prs": 0,
+        "watchers": 10,
+        "size_kb": 265623
+      },
       {
         "date": "2026-12-17",
         "stars": 129,
@@ -2310,14 +2318,19 @@
     ]
   },
   "views": {
-    "collected_at": "2026-12-17T16:39:38Z",
+    "collected_at": "2026-12-18T16:20:12Z",
     "summary": {
       "last_14_days": {
-        "count": 105,
-        "uniques": 105
+        "count": 109,
+        "uniques": 103
       }
     },
     "daily": [
+      {
+        "date": "2026-12-17",
+        "count": 13,
+        "uniques": 13
+      },
       {
         "date": "2026-12-16",
         "count": 15,
