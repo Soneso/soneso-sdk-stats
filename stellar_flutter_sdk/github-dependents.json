@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "dependents_list": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "repos": [
       {
         "owner": "cypherstack",
@@ -270,6 +270,11 @@
     ]
   },
   "daily": [
+    {
+      "date": "2026-12-18",
+      "dependent_repos": 92,
+      "dependent_packages": 7
+    },
     {
       "date": "2026-12-17",
       "dependent_repos": 92,
