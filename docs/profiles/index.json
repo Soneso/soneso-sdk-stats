@@ -2,12 +2,12 @@
   "schema_version": 1,
   "methodology": {
     "definition_version": "dashboard-v1-response-v3",
-    "generated_at": "2026-12-18T16:33:55.063152Z",
-    "as_of": "2026-12-18T16:33:55.000746Z",
-    "build_commit": "108f46c791f2c1c9db93316a4e8ef560e7b54b80",
+    "generated_at": "2026-12-19T15:39:23.393666Z",
+    "as_of": "2026-12-19T15:39:23.332962Z",
+    "build_commit": "7d5efd2c069d8ea95831ae6f950b55ffd54bdb2c",
     "working_tree_dirty": false,
     "dashboard_url": "https://soneso.github.io/soneso-sdk-stats/#definitions",
-    "definitions_at_commit": "https://github.com/Soneso/soneso-sdk-stats/blob/108f46c791f2c1c9db93316a4e8ef560e7b54b80/docs/index.html#L296",
+    "definitions_at_commit": "https://github.com/Soneso/soneso-sdk-stats/blob/7d5efd2c069d8ea95831ae6f950b55ffd54bdb2c/docs/index.html#L296",
     "proposal_url": "https://github.com/SCF-Public-Goods-Maintenance/pg-atlas-backend/issues/80"
   },
   "sdks": [
