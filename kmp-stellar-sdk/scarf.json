@@ -1,61 +1,69 @@
 {
   "schema_version": 1,
   "latest": {
-    "as_of": "2026-12-17",
-    "data_through": "2026-12-14",
-    "downloads_90d": 30323,
-    "unique_sources_90d": 2380,
-    "window_start": "2026-09-19",
-    "window_end": "2026-12-18"
+    "as_of": "2026-12-19",
+    "data_through": "2026-12-16",
+    "downloads_90d": 30573,
+    "unique_sources_90d": 2334,
+    "window_start": "2026-09-21",
+    "window_end": "2026-12-20"
   },
   "packages_90d": [
     {
-      "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 3980,
-      "unique_origins": 483
+      "name": "com.soneso.stellar/stellar-sdk-jvm",
+      "downloads": 3956,
+      "unique_origins": 366
     },
     {
-      "name": "com.soneso.stellar/stellar-sdk-jvm",
-      "downloads": 3872,
-      "unique_origins": 365
+      "name": "com.soneso.stellar/stellar-sdk",
+      "downloads": 3933,
+      "unique_origins": 474
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
-      "downloads": 3735,
-      "unique_origins": 380
+      "downloads": 3774,
+      "unique_origins": 374
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
-      "downloads": 3576,
-      "unique_origins": 363
+      "downloads": 3603,
+      "unique_origins": 355
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 3344,
-      "unique_origins": 333
+      "downloads": 3390,
+      "unique_origins": 334
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 3307,
-      "unique_origins": 405
+      "downloads": 3298,
+      "unique_origins": 401
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 3209,
-      "unique_origins": 256
+      "downloads": 3202,
+      "unique_origins": 247
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 3144,
-      "unique_origins": 858
+      "downloads": 3184,
+      "unique_origins": 854
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 2156,
-      "unique_origins": 323
+      "downloads": 2233,
+      "unique_origins": 333
     }
   ],
   "daily": [
+    {
+      "date": "2026-12-16",
+      "downloads": 362
+    },
+    {
+      "date": "2026-12-15",
+      "downloads": 94
+    },
     {
       "date": "2026-12-14",
       "downloads": 71
