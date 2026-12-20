@@ -1,58 +1,58 @@
 {
   "schema_version": 1,
   "latest": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "data_through": "2026-12-16",
-    "downloads_90d": 30573,
-    "unique_sources_90d": 2334,
-    "window_start": "2026-09-21",
-    "window_end": "2026-12-20"
+    "downloads_90d": 30328,
+    "unique_sources_90d": 2306,
+    "window_start": "2026-09-22",
+    "window_end": "2026-12-21"
   },
   "packages_90d": [
     {
-      "name": "com.soneso.stellar/stellar-sdk-jvm",
-      "downloads": 3956,
-      "unique_origins": 366
+      "name": "com.soneso.stellar/stellar-sdk",
+      "downloads": 3923,
+      "unique_origins": 472
     },
     {
-      "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 3933,
-      "unique_origins": 474
+      "name": "com.soneso.stellar/stellar-sdk-jvm",
+      "downloads": 3886,
+      "unique_origins": 363
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
-      "downloads": 3774,
-      "unique_origins": 374
+      "downloads": 3764,
+      "unique_origins": 363
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
-      "downloads": 3603,
-      "unique_origins": 355
+      "downloads": 3593,
+      "unique_origins": 347
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 3390,
-      "unique_origins": 334
+      "downloads": 3384,
+      "unique_origins": 332
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 3298,
-      "unique_origins": 401
+      "downloads": 3294,
+      "unique_origins": 400
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 3202,
-      "unique_origins": 247
+      "downloads": 3193,
+      "unique_origins": 244
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 3184,
-      "unique_origins": 854
+      "downloads": 3061,
+      "unique_origins": 853
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 2233,
-      "unique_origins": 333
+      "downloads": 2230,
+      "unique_origins": 332
     }
   ],
   "daily": [
