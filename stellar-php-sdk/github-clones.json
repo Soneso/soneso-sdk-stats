@@ -1,13 +1,18 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-20T15:29:15Z",
+  "collected_at": "2026-12-21T19:37:34Z",
   "summary": {
     "last_14_days": {
-      "count": 349,
-      "uniques": 156
+      "count": 339,
+      "uniques": 144
     }
   },
   "daily": [
+    {
+      "date": "2026-12-20",
+      "count": 9,
+      "uniques": 6
+    },
     {
       "date": "2026-12-19",
       "count": 7,
