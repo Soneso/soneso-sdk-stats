@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "releases": {
-    "collected_at": "2026-12-21T19:50:57Z",
+    "collected_at": "2026-12-22T17:37:56Z",
     "summary": {
       "total_releases": 35,
       "latest_release": "v1.20.0",
@@ -224,15 +224,15 @@
     ]
   },
   "commits": {
-    "collected_at": "2026-12-21T19:50:57Z",
+    "collected_at": "2026-12-22T17:37:56Z",
     "weekly": [
       {
         "week_start": "2026-12-20",
-        "total": 0,
+        "total": 8,
         "days": [
-          0,
-          0,
-          0,
+          2,
+          1,
+          5,
           0,
           0,
           0,
@@ -241,41 +241,41 @@
       },
       {
         "week_start": "2026-12-13",
-        "total": 0,
+        "total": 17,
         "days": [
+          1,
+          5,
+          4,
+          3,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
+          4,
           0
         ]
       },
       {
         "week_start": "2026-12-06",
-        "total": 6,
+        "total": 24,
         "days": [
-          0,
-          0,
-          0,
-          0,
           3,
-          3,
-          0
+          4,
+          2,
+          1,
+          6,
+          5,
+          3
         ]
       },
       {
         "week_start": "2026-11-29",
-        "total": 5,
+        "total": 14,
         "days": [
-          0,
-          0,
+          2,
+          3,
           1,
           4,
           0,
-          0,
-          0
+          2,
+          2
         ]
       },
       {
