@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
   "releases": {
-    "collected_at": "2026-12-22T17:37:56Z",
+    "collected_at": "2026-12-23T17:25:30Z",
     "summary": {
-      "total_releases": 122,
-      "latest_release": "3.14.0",
-      "latest_release_date": "2026-12-10",
-      "releases_last_90d": 7,
-      "releases_last_365d": 22,
+      "total_releases": 123,
+      "latest_release": "3.15.0",
+      "latest_release_date": "2026-12-23",
+      "releases_last_90d": 8,
+      "releases_last_365d": 23,
       "avg_days_between_releases": 19.5
     },
     "all": [
+      {
+        "tag": "3.15.0",
+        "name": "v3.15.0 - Smart account hardening",
+        "published_at": "2026-12-23T00:58:28Z",
+        "prerelease": false
+      },
       {
         "tag": "3.14.0",
         "name": "v3.14.0 - Horizon response hardening",
@@ -746,16 +752,16 @@
     ]
   },
   "commits": {
-    "collected_at": "2026-12-22T17:37:56Z",
+    "collected_at": "2026-12-23T17:25:30Z",
     "weekly": [
       {
         "week_start": "2026-12-20",
-        "total": 0,
+        "total": 14,
         "days": [
-          0,
-          0,
-          0,
-          0,
+          1,
+          6,
+          5,
+          2,
           0,
           0,
           0
@@ -763,41 +769,41 @@
       },
       {
         "week_start": "2026-12-13",
-        "total": 0,
+        "total": 19,
         "days": [
           0,
+          2,
+          4,
+          2,
           0,
-          0,
-          0,
-          0,
-          0,
+          11,
           0
         ]
       },
       {
         "week_start": "2026-12-06",
-        "total": 1,
+        "total": 24,
         "days": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0
+          3,
+          6,
+          3,
+          2,
+          4,
+          3,
+          3
         ]
       },
       {
         "week_start": "2026-11-29",
-        "total": 5,
+        "total": 22,
         "days": [
-          0,
-          0,
+          5,
+          4,
           4,
           1,
-          0,
-          0,
-          0
+          3,
+          3,
+          2
         ]
       },
       {
