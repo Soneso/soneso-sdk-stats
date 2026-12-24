@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-23T16:57:28Z",
+  "collected_at": "2026-12-24T16:59:42Z",
   "summary": {
     "last_14_days": {
-      "count": 339,
+      "count": 278,
       "uniques": 136
     }
   },
