@@ -1,16 +1,22 @@
 {
   "schema_version": 1,
   "releases": {
-    "collected_at": "2026-12-31T17:57:16Z",
+    "collected_at": "2027-01-01T18:17:50Z",
     "summary": {
-      "total_releases": 123,
-      "latest_release": "3.15.0",
-      "latest_release_date": "2026-12-23",
-      "releases_last_90d": 7,
-      "releases_last_365d": 23,
-      "avg_days_between_releases": 19.5
+      "total_releases": 124,
+      "latest_release": "3.16.0",
+      "latest_release_date": "2026-12-31",
+      "releases_last_90d": 8,
+      "releases_last_365d": 24,
+      "avg_days_between_releases": 19.4
     },
     "all": [
+      {
+        "tag": "3.16.0",
+        "name": "v3.16.0 - Horizon stream and anchor hardening",
+        "published_at": "2026-12-31T20:16:33Z",
+        "prerelease": false
+      },
       {
         "tag": "3.15.0",
         "name": "v3.15.0 - Smart account hardening",
@@ -752,18 +758,18 @@
     ]
   },
   "commits": {
-    "collected_at": "2026-12-31T17:57:16Z",
+    "collected_at": "2027-01-01T18:17:50Z",
     "weekly": [
       {
         "week_start": "2026-12-27",
-        "total": 21,
+        "total": 27,
         "days": [
           0,
           9,
           10,
           0,
+          6,
           2,
-          0,
           0
         ]
       },
