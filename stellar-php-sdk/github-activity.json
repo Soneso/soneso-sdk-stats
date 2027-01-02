@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "releases": {
-    "collected_at": "2027-01-01T18:17:50Z",
+    "collected_at": "2027-01-02T16:57:00Z",
     "summary": {
       "total_releases": 95,
       "latest_release": "1.21.0",
@@ -584,7 +584,7 @@
     ]
   },
   "commits": {
-    "collected_at": "2027-01-01T18:17:50Z",
+    "collected_at": "2027-01-02T16:57:00Z",
     "weekly": [
       {
         "week_start": "2026-12-27",
