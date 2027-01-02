@@ -1,64 +1,64 @@
 {
   "schema_version": 1,
   "latest": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "data_through": "2026-12-30",
-    "downloads_90d": 31461,
-    "unique_sources_90d": 1955,
-    "window_start": "2026-10-04",
-    "window_end": "2027-01-02"
+    "downloads_90d": 31667,
+    "unique_sources_90d": 1957,
+    "window_start": "2026-10-05",
+    "window_end": "2027-01-03"
   },
   "packages_90d": [
     {
       "name": "com.soneso.stellar/stellar-sdk",
-      "downloads": 4225,
-      "unique_origins": 490
+      "downloads": 4292,
+      "unique_origins": 494
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-jvm",
-      "downloads": 3985,
-      "unique_origins": 366
-    },
-    {
-      "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
-      "downloads": 3833,
-      "unique_origins": 377
-    },
-    {
-      "name": "com.soneso.stellar/stellar-sdk-iosx64",
-      "downloads": 3667,
+      "downloads": 3982,
       "unique_origins": 365
     },
     {
+      "name": "com.soneso.stellar/stellar-sdk-iossimulatorarm64",
+      "downloads": 3840,
+      "unique_origins": 378
+    },
+    {
+      "name": "com.soneso.stellar/stellar-sdk-iosx64",
+      "downloads": 3679,
+      "unique_origins": 367
+    },
+    {
       "name": "com.soneso.stellar/stellar-sdk-macosx64",
-      "downloads": 3647,
-      "unique_origins": 425
+      "downloads": 3635,
+      "unique_origins": 421
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-iosarm64",
-      "downloads": 3424,
-      "unique_origins": 357
+      "downloads": 3420,
+      "unique_origins": 356
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-macosarm64",
-      "downloads": 3262,
-      "unique_origins": 248
+      "downloads": 3274,
+      "unique_origins": 252
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-js",
-      "downloads": 2871,
-      "unique_origins": 353
+      "downloads": 2902,
+      "unique_origins": 356
     },
     {
       "name": "com.soneso.stellar/stellar-sdk-android",
-      "downloads": 2547,
-      "unique_origins": 330
+      "downloads": 2643,
+      "unique_origins": 332
     }
   ],
   "daily": [
     {
       "date": "2026-12-30",
-      "downloads": 64
+      "downloads": 326
     },
     {
       "date": "2026-12-29",
